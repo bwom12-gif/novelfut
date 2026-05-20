@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "988040124618",
+    "project_id": "novelfut",
+    "storage_bucket": "novelfut.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:988040124618:android:d6da6bd2f0248fb33afc33",
+        "android_client_info": {
+          "package_name": "com.example.novelfut"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyALT9wOEODEcIRH2JqZMs0OtPhAWw_1TzU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
